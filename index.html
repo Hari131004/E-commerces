@@ -1,0 +1,63 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ShopEase | Smart Shopping Made Simple</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="header">
+    ShopEase 🛒
+    <button class="dark-toggle" onclick="toggleDarkMode()">🌙</button>
+  </div>
+
+  <div id="authSection">
+    <div class="container" id="signupSection">
+      <h2>Create Your ShopEase Account</h2>
+      <form id="signupForm">
+        <input type="text" id="signupName" placeholder="Name" required>
+        <input type="email" id="signupEmail" placeholder="Email" required>
+        <input type="password" id="signupPassword" placeholder="Password" required>
+        <button type="submit">Sign Up</button>
+      </form>
+      <span class="switch-link" onclick="showLogin()">Already have an account? Login</span>
+      <div id="message"></div>
+    </div>
+
+    <div class="container" id="loginSection" style="display:none;">
+      <h2>Welcome Back to ShopEase</h2>
+      <form id="loginForm">
+        <input type="email" id="loginEmail" placeholder="Email" required>
+        <input type="password" id="loginPassword" placeholder="Password" required>
+        <button type="submit">Login</button>
+      </form>
+      <span class="switch-link" onclick="showSignup()">Don't have an account? Sign Up</span>
+      <div id="message"></div>
+    </div>
+  </div>
+
+  <div id="mainSection" style="display:none;">
+    <button class="logout-btn" onclick="logout()">Logout</button>
+    <div class="welcome" id="welcome"></div>
+    <div class="products" id="products"></div>
+    <button class="show-cart" onclick="toggleCart()">🛒</button>
+    <div class="cart" id="cart">
+      <h2>Your Cart</h2>
+      <div id="cart-items"></div>
+      <div class="cart-total" id="cart-total"></div>
+      <button onclick="checkout()">Checkout</button>
+      <button style="margin-top: 10px;" onclick="toggleCart()">Close</button>
+    </div>
+  </div>
+
+  <div class="footer">
+    &copy; 2025 <b>ShopEase</b> | 
+    <a href="#">Home</a>
+    <a href="#">Contact</a>
+    <a href="#">About</a>
+    | Designed by <span style="color:#ffca3a;"><b>Srihari</b></span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
